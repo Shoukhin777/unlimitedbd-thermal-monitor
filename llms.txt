@@ -1,0 +1,18 @@
+# UnlimitedBD Thermal Monitor
+
+> Read local Linux thermal-zone sensor observations and evaluate them against an explicit operator-specified temperature policy.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Temperature observations in integer millidegrees Celsius; an explicit warning and critical threshold. Optional local Linux thermal-zone collector.
+
+Outputs: Per-sensor status, aggregate worst status and unavailable sensor count.
+
+Limits: Linux thermal-zone sensor read only; sensor type labels and units depend on kernel/driver. Windows and unsupported systems return unavailable. No CPU throttling, fan control, shutdown, hardware modification or safety certification. Thresholds are caller-selected, not hardware recommendations.

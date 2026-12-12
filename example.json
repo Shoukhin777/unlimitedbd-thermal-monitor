@@ -1,0 +1,18 @@
+{
+  "warning_mc": 70000,
+  "critical_mc": 85000,
+  "sensors": [
+    {
+      "id": "demo-0",
+      "temperature_mc": 65000
+    },
+    {
+      "id": "demo-1",
+      "temperature_mc": 80000
+    },
+    {
+      "id": "demo-2",
+      "temperature_mc": null
+    }
+  ]
+}
